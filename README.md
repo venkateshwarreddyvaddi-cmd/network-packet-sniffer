@@ -1,2 +1,3 @@
-# network-packet-sniffer
-Professional network packet sniffer with protocol parsing, credential detection, and PCAP capture.
+# Network Packet Sniffer
+
+A brief description of the project.
